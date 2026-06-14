@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MannyQ Builds — Websites That Convert & Automations That Scale</title>
+  <meta name="description" content="We build high-performance websites that turn visitors into customers and deploy custom DM automations so you can scale on autopilot. Book a free growth call today." />
+  <meta name="theme-color" content="#050507" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>⚡</text></svg>" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="navbar__logo" aria-label="MannyQ Builds Home">
+        MannyQ<span>.</span>
+      </a>
+      <ul class="navbar__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="#contact" class="btn btn--primary" id="nav-cta">
+            Book a Call
+            <span class="btn__arrow">→</span>
+          </a>
+        </li>
+      </ul>
+      <button class="navbar__hamburger" id="hamburger-btn" aria-label="Open mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="navbar__mobile" id="mobile-nav" role="dialog" aria-label="Mobile navigation">
+    <button class="navbar__mobile-close" id="mobile-nav-close" aria-label="Close mobile menu">✕</button>
+    <a href="#services" class="mobile-nav-link">Services</a>
+    <a href="#portfolio" class="mobile-nav-link">Work</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="#contact" class="btn btn--primary mobile-nav-link">Book a Call →</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__glow"></div>
+    <div class="hero__glow hero__glow--secondary"></div>
+    <div class="hero__grid"></div>
+
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Accepting New Clients
+        </div>
+
+        <h1>
+          We build websites that <span class="highlight">turn visitors into customers</span>, and automate the boring stuff so you can scale.
+        </h1>
+
+        <p class="hero__sub">
+          High-performance web development paired with custom automation engines. Stop leaving money on the table — let your website and DMs work 24/7.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary btn--large" id="hero-cta">
+            Book a Growth Call
+            <span class="btn__arrow">→</span>
+          </a>
+          <a href="#services" class="btn btn--outline" id="hero-secondary-cta">
+            See What We Build
+          </a>
+        </div>
+
+        <div class="hero__stats">
+          <div>
+            <div class="hero__stat-value" id="stat-projects">50+</div>
+            <div class="hero__stat-label">Projects Shipped</div>
+          </div>
+          <div>
+            <div class="hero__stat-value" id="stat-conversion">3.2×</div>
+            <div class="hero__stat-label">Avg. Conversion Lift</div>
+          </div>
+          <div>
+            <div class="hero__stat-value" id="stat-speed">&lt;1s</div>
+            <div class="hero__stat-label">Load Times</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__header reveal">
+        <span class="section-label">The Unfair Advantage</span>
+        <h2>Two weapons. One outcome:<br /><span style="color:var(--accent)">unstoppable growth.</span></h2>
+      </div>
+
+      <div class="services__grid">
+        <!-- Pillar 1 -->
+        <div class="service-card reveal" id="service-websites">
+          <span class="service-card__number">01</span>
+          <div class="service-card__icon">⚡</div>
+          <h3>Conversion-Obsessed Websites</h3>
+          <p>
+            Fast, modern frontends that don't just look good — they <strong>sell</strong>. Every pixel is engineered to move visitors down your funnel and into your checkout, calendar, or inbox.
+          </p>
+          <ul class="service-card__features">
+            <li>Sub-second load times</li>
+            <li>Mobile-first responsive design</li>
+            <li>SEO-hardened architecture</li>
+            <li>Analytics & heatmap integration</li>
+            <li>A/B test ready</li>
+          </ul>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="service-card reveal" id="service-automations">
+          <span class="service-card__number">02</span>
+          <div class="service-card__icon">🤖</div>
+          <h3>DM Sales Automations</h3>
+          <p>
+            Custom WhatsApp and Instagram DM bots that instantly convert inquiries into closed sales — <strong>while the owner sleeps</strong>. Your inbox becomes a 24/7 revenue machine.
+          </p>
+          <ul class="service-card__features">
+            <li>WhatsApp Business API bots</li>
+            <li>Instagram DM auto-replies</li>
+            <li>Lead qualification flows</li>
+            <li>CRM & calendar sync</li>
+            <li>Real-time notifications</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <section class="marquee-section" id="industries">
+    <div class="marquee-section__header">
+      <h2>Who We Help</h2>
+    </div>
+    <div class="marquee-wrapper">
+      <div class="marquee-track" id="marquee-track">
+        <!-- Duplicated for seamless loop -->
+        <div class="marquee-item"><span class="dot"></span>Restaurants</div>
+        <div class="marquee-item"><span class="dot"></span>Salons</div>
+        <div class="marquee-item"><span class="dot"></span>E-commerce</div>
+        <div class="marquee-item"><span class="dot"></span>Real Estate</div>
+        <div class="marquee-item"><span class="dot"></span>Creators</div>
+        <div class="marquee-item"><span class="dot"></span>Gyms</div>
+        <div class="marquee-item"><span class="dot"></span>Startups</div>
+        <div class="marquee-item"><span class="dot"></span>Agencies</div>
+        <!-- Duplicate -->
+        <div class="marquee-item"><span class="dot"></span>Restaurants</div>
+        <div class="marquee-item"><span class="dot"></span>Salons</div>
+        <div class="marquee-item"><span class="dot"></span>E-commerce</div>
+        <div class="marquee-item"><span class="dot"></span>Real Estate</div>
+        <div class="marquee-item"><span class="dot"></span>Creators</div>
+        <div class="marquee-item"><span class="dot"></span>Gyms</div>
+        <div class="marquee-item"><span class="dot"></span>Startups</div>
+        <div class="marquee-item"><span class="dot"></span>Agencies</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio__header reveal">
+        <div>
+          <span class="section-label">Selected Work</span>
+          <h2>Built to convert.<br />Designed to impress.</h2>
+        </div>
+        <a href="#contact" class="btn btn--outline" id="portfolio-cta">
+          Start Your Project →
+        </a>
+      </div>
+
+      <div class="portfolio__grid" id="portfolio-grid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA / CONTACT ============ -->
+  <section class="cta" id="contact">
+    <div class="container">
+      <div class="cta__wrapper reveal">
+        <div class="cta__glow"></div>
+
+        <div class="cta__content">
+          <!-- Left -->
+          <div class="cta__left">
+            <span class="section-label">Stop Losing Revenue</span>
+            <h2>
+              Every day without automation is a day you're <span class="highlight">leaving money on the table.</span>
+            </h2>
+            <p>
+              Your competitors are already using smart websites and DM bots to close deals 24/7. Don't get left behind. Lock in your growth call — it's free, fast, and zero-pressure.
+            </p>
+            <div class="cta__trust">
+              <span class="cta__trust-icon">🔒</span>
+              <span>No spam. No commitment. Just a 15-min strategy session.</span>
+            </div>
+          </div>
+
+          <!-- Right — Form -->
+          <form class="cta__form" id="contact-form" aria-label="Contact form">
+            <div class="cta__form-row">
+              <div class="cta__form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" name="name" placeholder="John Doe" required autocomplete="name" />
+              </div>
+              <div class="cta__form-group">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" name="email" placeholder="john@company.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="cta__form-group">
+              <label for="form-business">Business Type</label>
+              <select id="form-business" name="business" required>
+                <option value="" disabled selected>Select your industry</option>
+                <option value="restaurant">Restaurant / Food</option>
+                <option value="salon">Salon / Beauty</option>
+                <option value="ecommerce">E-commerce / Retail</option>
+                <option value="realestate">Real Estate</option>
+                <option value="creator">Creator / Influencer</option>
+                <option value="gym">Gym / Fitness</option>
+                <option value="startup">Tech Startup</option>
+                <option value="agency">Agency</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="cta__form-group">
+              <label for="form-message">What do you need?</label>
+              <textarea id="form-message" name="message" placeholder="Tell us about your project or goals..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--large" id="form-submit" style="width:100%;">
+              Lock In Your Call
+              <span class="btn__arrow">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">MannyQ<span>.</span></div>
+        <p class="footer__copy" id="footer-copy"></p>
+        <div class="footer__socials" id="footer-socials">
+          <!-- Injected by JS from contact.js -->
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="contact.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
